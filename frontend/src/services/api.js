@@ -1,7 +1,7 @@
 import axios from "axios";
 
-const API = axios.create({
-  baseURL: "http://localhost:5000", // backend URL
+const api = axios.create({
+  baseURL: "https://medisafe-backend.onrender.com", // <-- your Render backend URL
 });
 
-export default API;
+export default api;
